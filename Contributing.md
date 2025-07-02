@@ -1,5 +1,3 @@
-# Contributing
-
 We welcome contributions! Please:
 
 1. Fork the repo
