@@ -1,7 +1,0 @@
-Configures the destination folder and LLM model location:
-
-```bash
-{
-  "destination_folder": "F:/Organized Cabinet",
-  "llm_model_path": "models/mistral-7b-instruct-v0.2.Q5_K_M.gguf"
-}
