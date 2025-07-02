@@ -12,14 +12,14 @@ git clone https://github.com/Usmcfrog/jd-file-organizer.git
 cd jd-file-organizer
 pip install -r requirements.txt
 
-Quick Start
+### Quick Start
 Configure your folders in preferences.json.
 
 Customize your Johnny.Decimal structure in jd_structure.json.
 
 Run the app:
 
-bash
+```bash
 Copy
 Edit
 python main.py
@@ -27,9 +27,7 @@ Select files to organize. Review or correct the suggested folder as needed.
 
 
 
----
-
-## **3. How It Works**
+### **3. How It Works**
 
 ```markdown
 # How It Works
